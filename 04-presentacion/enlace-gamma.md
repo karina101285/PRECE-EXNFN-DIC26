@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Convivencia-escolar-y-acoso-digital-rg5ggbmt8lvwtip
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
